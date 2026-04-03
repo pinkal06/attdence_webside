@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+}
+
+.navbar {
+    background: #333;
+    padding: 10px;
+}
+
+.navbar h2 {
+    color: white;
+    display: inline;
+}
+
+.navbar a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
